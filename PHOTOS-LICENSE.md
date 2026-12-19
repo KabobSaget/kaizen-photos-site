@@ -1,7 +1,7 @@
 # Photographs, video and logo: all rights reserved
 
 Every photograph and video in `public/assets/photos/` and `public/assets/video/`, and the logo
-and icons in `public/assets/img/`, are © 2026 Bernie (Kaizen Photos by Bernie). All rights reserved.
+and icons in `public/assets/img/`, are © 2026 Bernie (Kaizen Photos). All rights reserved.
 
 The MIT License in [LICENSE](LICENSE) applies to the website code only. It does not give anyone
 permission to copy, reuse, edit or sell these images. To ask about using a photo, use the

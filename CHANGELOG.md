@@ -4,6 +4,25 @@ All notable changes to this website are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-18
+
+### Added
+
+- Custom address https://kaizenphotos.pixelpeaktools.com, set up as a Cloudflare Pages custom
+  domain (CNAME `kaizenphotos` → `kaizen-photos-site.pages.dev` on pixelpeaktools.com). The
+  `pages.dev` address still works.
+
+### Changed
+
+- Site name shortened from "Kaizen Photos by Bernie" to "Kaizen Photos" in the header, home page
+  title, browser tab titles, link previews, footer, README, LICENSE and PHOTOS-LICENSE. The
+  photographs are still credited to Bernie.
+- `ASSET_VERSION` raised to 1.1.0 so browsers load the updated stylesheet and script.
+
+### Removed
+
+- The test message sent during setup was deleted from the `kaizen-messages` storage.
+
 ## [1.0.1] - 2026-12-18
 
 ### Added

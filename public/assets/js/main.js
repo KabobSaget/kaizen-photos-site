@@ -1,4 +1,4 @@
-// Kaizen Photos by Bernie: menu, home video control, gallery lightbox and contact form.
+// Kaizen Photos: menu, home video control, gallery lightbox and contact form.
 "use strict";
 
 // Mobile menu

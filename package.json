@@ -1,8 +1,8 @@
 {
   "name": "kaizen-photos-site",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": true,
-  "description": "Kaizen Photos by Bernie: a static photography portfolio for Cloudflare Pages.",
+  "description": "Kaizen Photos: a static photography portfolio for Cloudflare Pages.",
   "license": "MIT",
   "scripts": {
     "fonts": "node scripts/copy-fonts.mjs",

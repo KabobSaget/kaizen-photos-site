@@ -1,5 +1,5 @@
 {
-  "siteName": "Kaizen Photos by Bernie",
+  "siteName": "Kaizen Photos",
   "author": "Bernie",
   "description": "Motorsports and nature photography by Bernie, captured at race tracks and wild places across North America.",
   "year": 2026,
@@ -22,7 +22,7 @@
     }
   ],
   "home": {
-    "title": "Kaizen Photos by Bernie",
+    "title": "Kaizen Photos",
     "button": "View Work"
   },
   "galleries": [

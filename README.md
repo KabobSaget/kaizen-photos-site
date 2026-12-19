@@ -1,10 +1,10 @@
-# Kaizen Photos by Bernie
+# Kaizen Photos
 
 Motorsports and nature photography by Bernie: a fast, free static website hosted on
 [Cloudflare Pages](https://pages.cloudflare.com/). It replaces the old Adobe Portfolio site at
 `kaizenphotos.myportfolio.com`.
 
-**Live site:** https://kaizen-photos-site.pages.dev
+**Live site:** https://kaizenphotos.pixelpeaktools.com (also at https://kaizen-photos-site.pages.dev)
 
 **Pages:** Home (Evokai) · Work · Racing (86 photos) · Nature (52 photos) · About Me · Contact
 
@@ -82,10 +82,12 @@ Keys starting with `rate:` are temporary spam-limit entries and delete themselve
 The free plan allows 1,000 saved messages a day and 1 GB of storage, far more than a portfolio
 contact form needs.
 
-### 4. Optional: use your own domain
+### 4. Custom domain
 
-**dash.cloudflare.com:** your Pages project > **Custom domains** > **Set up a custom domain**, and
-follow the prompts.
+The site also answers at `kaizenphotos.pixelpeaktools.com`. It was added in
+**dash.cloudflare.com:** `kaizen-photos-site` project > **Custom domains** > **Set up a custom domain**.
+Because pixelpeaktools.com already uses Cloudflare DNS, Cloudflare created the CNAME record
+(`kaizenphotos` → `kaizen-photos-site.pages.dev`) and the HTTPS certificate automatically.
 
 ## Updating the site
 

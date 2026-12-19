@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 SITE = json.loads((ROOT / "content" / "site.json").read_text(encoding="utf-8"))
 MANIFEST = json.loads((PUBLIC / "assets" / "photos" / "manifest.json").read_text(encoding="utf-8"))
-ASSET_VERSION = "1.0.0"  # Bump when CSS or JS changes so browsers fetch the new files.
+ASSET_VERSION = "1.1.0"  # Bump when CSS or JS changes so browsers fetch the new files.
 
 
 def page(path, title, body, *, body_class="", description=None):
