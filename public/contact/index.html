@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kaizen Photos by Bernie</title>
+  <meta name="description" content="Send Bernie a message.">
+  <meta property="og:title" content="Contact | Kaizen Photos by Bernie">
+  <meta property="og:description" content="Send Bernie a message.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/img/icon-512.png">
+  <meta name="theme-color" content="#222222">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=1.0.0">
+  <script src="/assets/js/main.js?v=1.0.0" defer></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img src="/assets/img/logo.jpg" width="48" height="48" alt="">
+      <span>Kaizen Photos by Bernie</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span><span class="bar" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/">Evokai</a></li>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="/about/">About Me</a></li>
+        <li><a href="/contact/" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap prose-layout">
+      <h1 class="page-title">Contact</h1>
+      <div class="prose">
+        <p>Welcome, visitors,</p>
+        <p>I wanted to take a moment to express my sincere gratitude for your continued support in exploring my photography website. Feel free to share your thoughts, or leave a message if you just want to say hello!</p>
+        <p>Stay tuned for updates.</p>
+      </div>
+      <form class="contact-form" action="/api/contact" method="post">
+        <p class="form-row">
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        </p>
+        <p class="form-row">
+          <label for="email">Email address <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        </p>
+        <p class="form-row">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
+        </p>
+        <p class="hp" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </p>
+        <p><button class="button" type="submit">Submit</button></p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Kaizen Photos by Bernie. All photographs are the property of Bernie and may not be used without permission.</p>
+  </footer>
+</body>
+</html>

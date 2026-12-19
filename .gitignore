@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store
+Thumbs.db
+__pycache__/
+# Original full-size photos stay out of the repo (keep them in your own backups).
+originals/

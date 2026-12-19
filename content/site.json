@@ -1,0 +1,69 @@
+{
+  "siteName": "Kaizen Photos by Bernie",
+  "author": "Bernie",
+  "description": "Motorsports and nature photography by Bernie, captured at race tracks and wild places across North America.",
+  "year": 2026,
+  "nav": [
+    {
+      "label": "Evokai",
+      "href": "/"
+    },
+    {
+      "label": "Work",
+      "href": "/work/"
+    },
+    {
+      "label": "About Me",
+      "href": "/about/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "home": {
+    "title": "Kaizen Photos by Bernie",
+    "button": "View Work"
+  },
+  "galleries": [
+    {
+      "id": "racing",
+      "path": "/racing/",
+      "title": "Racing",
+      "year": "2024",
+      "cover": "racing-003.jpg",
+      "caption": "A collection of images captured at North America's most iconic race tracks. Motorsports is poetry in motion."
+    },
+    {
+      "id": "nature",
+      "path": "/landscape/",
+      "title": "Nature",
+      "year": "2024",
+      "cover": "nature-cover.jpg",
+      "caption": "Landscape and close-up images captured in some of North America's more exotic settings."
+    }
+  ],
+  "about": {
+    "title": "About Me",
+    "paragraphs": [
+      "Welcome, visitors,",
+      "I hope this message finds you well. I wanted to take a moment to express my sincere gratitude for your continued support in exploring my photography website. Your presence means the world to me, and I am truly thankful for each and every one of you who takes the time to appreciate my work.",
+      "Photography, for me, is a passion that combines the beauty of nature and the thrill of motorsports: true poetry in motion. It's an art form that allows me to capture fleeting moments, freeze them in time, and share them with you all.",
+      "As an amateur photographer, I find that your encouragement motivates me to pursue my passion even further. I am excited to announce my plans to expand the content on my website with captivating images from my travels to various events and the mesmerizing beauty of nature. Each click of the shutter is an opportunity to tell a unique story, and I am eager to share more of these stories with you.",
+      "Stay tuned for updates as I embark on new adventures and bring fresh perspectives through my lens. Your support fuels my creative journey, and I am grateful to have you as part of this community.",
+      "Thank you once again for being a part of my photography adventure."
+    ],
+    "signoff": [
+      "Warm regards,",
+      "Bernie"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "paragraphs": [
+      "Welcome, visitors,",
+      "I wanted to take a moment to express my sincere gratitude for your continued support in exploring my photography website. Feel free to share your thoughts, or leave a message if you just want to say hello!",
+      "Stay tuned for updates."
+    ]
+  }
+}
