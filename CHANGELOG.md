@@ -4,6 +4,18 @@ All notable changes to this website are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-18
+
+### Added
+
+- Live site address (https://kaizen-photos-site.pages.dev) at the top of the README.
+
+### Changed
+
+- Deployed to Cloudflare Pages from GitHub (project `kaizen-photos-site`, production branch
+  `main`, output folder `public`). The contact form is connected to the Workers KV namespace
+  `kaizen-messages` through the `MESSAGES` binding.
+
 ## [1.0.0] - 2026-12-18
 
 First release: Kaizen Photos by Bernie moved from Adobe Portfolio (kaizenphotos.myportfolio.com)

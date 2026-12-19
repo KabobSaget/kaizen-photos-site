@@ -4,6 +4,8 @@ Motorsports and nature photography by Bernie: a fast, free static website hosted
 [Cloudflare Pages](https://pages.cloudflare.com/). It replaces the old Adobe Portfolio site at
 `kaizenphotos.myportfolio.com`.
 
+**Live site:** https://kaizen-photos-site.pages.dev
+
 **Pages:** Home (Evokai) · Work · Racing (86 photos) · Nature (52 photos) · About Me · Contact
 
 ## What's in this repository
