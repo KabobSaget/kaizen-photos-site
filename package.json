@@ -13,8 +13,8 @@
   },
   "devDependencies": {
     "@fontsource/oswald": "^5.3.1",
-    "html-validate": "^11.29.0",
-    "wrangler": "^4.176.0"
+    "html-validate": "^11.30.0",
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=22.19.0"
